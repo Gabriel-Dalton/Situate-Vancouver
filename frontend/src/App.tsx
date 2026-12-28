@@ -514,28 +514,6 @@ export default function App() {
                 />
               </Collapsible>
 
-              {lens === 'drive' && (
-                <Collapsible title="Traffic flow" defaultOpen={true}>
-                  <ul className="traffic-legend__list">
-                    <li className="traffic-legend__item">
-                      <span className="traffic-legend__swatch" style={{ background: '#4ade80' }} />
-                      <span>Free flow</span>
-                    </li>
-                    <li className="traffic-legend__item">
-                      <span className="traffic-legend__swatch" style={{ background: '#facc15' }} />
-                      <span>Moderate</span>
-                    </li>
-                    <li className="traffic-legend__item">
-                      <span className="traffic-legend__swatch" style={{ background: '#fb923c' }} />
-                      <span>Heavy</span>
-                    </li>
-                    <li className="traffic-legend__item">
-                      <span className="traffic-legend__swatch" style={{ background: '#f87171' }} />
-                      <span>Standstill</span>
-                    </li>
-                  </ul>
-                </Collapsible>
-              )}
               <div className="skytrain-legend" role="region" aria-label="SkyTrain line colors">
                 {SKYTRAIN_LEGEND.map(({ key, shortLabel }) => (
                   <span key={key} className="skytrain-legend__item">

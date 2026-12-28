@@ -26,7 +26,7 @@ Use these as the **script** in your “start here” message to testers.
 ### 2. Mobility lens
 
 - In the left rail, use **Mobility lens** to switch modes (e.g. **drive** vs **walk** vs **cycle**).
-- **Drive** uses the traffic-style TomTom context described in the UI; other modes load **mode-specific overlays** (feature counts shown in the rail). Ask whether the **default lens** matches how they commute.
+- **Drive** uses the base map; other modes load **mode-specific overlays** (feature counts shown in the rail). Ask whether the **default lens** matches how they commute.
 
 ### 3. Layers that matter on a trip
 

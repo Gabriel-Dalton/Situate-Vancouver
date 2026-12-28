@@ -1,5 +1,7 @@
 # Situate Vancouver
 
+**Retired.** This repository preserves the hackathon project for reference. Active development has ended.
+
 **City-scale insight for Metro Vancouver** — a map-first workspace that combines live-style layers, mobility context, and AI-assisted queries over a modern web stack.
 
 Situate began as a **hackathon project** and has grown into a structured monorepo aimed at production-style integration between a **Django** API, a **FastAPI** AI service, and a **React + MapLibre** frontend.

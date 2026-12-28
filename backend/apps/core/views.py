@@ -30,7 +30,7 @@ _LENS_SOURCES = {
         '/public-streets/exports/geojson?lang=en&timezone=America%2FVancouver'
         '&where=streetuse%20in%20(%22Local%22%2C%22Collector%22%2C%22Pedestrian%22)'
     ),
-    # Drive lens relies on TomTom traffic flow already on the map — no extra geometry.
+    # Drive uses the base map — no extra geometry.
     'drive': None,
 }
 
@@ -405,7 +405,7 @@ def lens_geojson(request, lens: str):
     GET /api/lens/<lens>/   lens ∈ {cycle, pedestrian, drive}
 
     Results are cached in Redis for 24 hours. Drive lens returns an empty
-    FeatureCollection (TomTom traffic flow already covers it on the map).
+    FeatureCollection.
     """
     if lens not in _LENS_SOURCES:
         return Response(
